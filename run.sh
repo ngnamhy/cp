@@ -1,0 +1,1 @@
+g++ main.cpp -o main -O2 -Dhvmegy && ./main <inp.inp >out.out 2>log.log
