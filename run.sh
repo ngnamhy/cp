@@ -1,1 +1,6 @@
-g++ main.cpp -o main -O2 -Dhvmegy && ./main <inp.inp >out.out 2>log.log
+#!/usr/bin/env bash
+
+name="$1"
+
+g++ "${name}.cpp" -o "${name}" -O2 -Dhvmegy \
+  && ./"${name}" < inp >out 2> log
